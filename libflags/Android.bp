@@ -9,6 +9,7 @@ cc_library {
     vendor_available: true,
     double_loadable: true,
     product_available: true,
+    recovery_available: true,
     shared_libs: [
         "libbase",
         "libcutils",
